@@ -10,7 +10,6 @@ import 'package:flutter_nhom2/my_hom_page.dart';
 import 'package:flutter_nhom2/my_place.dart';
 import 'package:flutter_nhom2/my_product.dart';
 import 'package:flutter_nhom2/newspage.dart';
-import 'package:flutter_nhom2/setting_page.dart';
 import 'package:flutter_nhom2/tinh_BMI.dart';
 import 'package:flutter_nhom2/welcom_charlie.dart';
 
@@ -29,7 +28,6 @@ class _HomepageState extends State<Homepage> {
       drawer: Drawer(
         child: Column(
           children: [
-            // ✅ HEADER CÓ ẢNH BO TRÒN
             Container(
               width: double.infinity,
               padding: const EdgeInsets.symmetric(vertical: 40),
@@ -79,7 +77,6 @@ class _HomepageState extends State<Homepage> {
                 padding: EdgeInsets.zero,
                 children: [
                   buildMenuItem(Icons.home, "Trang chủ", const Homepage()),
-                  buildMenuItem(Icons.settings, "Cài đặt", const SettingsPage()),
                   buildMenuItem(Icons.book, "Bài 1", const MyHomePage()),
                   buildMenuItem(Icons.color_lens, "Bài 2", MyPlace()),
                   buildMenuItem(Icons.dashboard_customize, "Bài 3", GuideToLayout()),
